@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dresses</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="index.html">Shop</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="dresses.html">Dresses</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="makeup.html">Makeup</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="slippers.html">Slippers</a>
+                </li>
+            </ul>
+        </div>
+        <div class="navbar-nav ml-auto">
+            <span class="nav-item nav-link" id="cart-icon">Cart (<span id="cart-count">0</span>)</span>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h1>Dresses</h1>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card border border-primary">
+                    <img class="card-img-top" src="red" alt="Red Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Red Dress</h5>
+                        <p class="card-text">$49.99</p>
+                        <button id="add-dress1" class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border border-primary">
+                    <img class="card-img-top" src="blue.jpg" alt="Blue Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Blue Dress</h5>
+                        <p class="card-text">$39.99</p>
+                        <button id="add-dress2" class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border border-primary">
+                    <img class="card-img-top" src="green.jpeg" alt="Green Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Green Dress</h5>
+                        <p class="card-text">$59.99</p>
+                        <button id="add-dress3" class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border border-primary">
+                    <img class="card-img-top" src="purple.jpg" alt="Purple Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Purple Dress</h5>
+                        <p class="card-text">$45.99</p>
+                        <button id="add-dress4" class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border border-primary">
+                    <img class="card-img-top" src="yellow.jpeg" alt="Yellow Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Yellow Dress</h5>
+                        <p class="card-text">$35.99</p>
+                        <button id="add-dress5" class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border border-primary">
+                    <img class="card-img-top" src="aqua.webp" alt="Aqua Dress">
+                    <div class="card-body">
+                        <h5 class="card-title">Aqua Dress</h5>
+                        <p class="card-text">$55.99</p>
+                        <button id="add-dress6" class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="cart-items"></div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>

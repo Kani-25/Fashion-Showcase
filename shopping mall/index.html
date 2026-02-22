@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Website</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="index.html">Shop</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="dresses.html">Dresses</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="makeup.html">Makeup</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="slippers.html">Slippers</a>
+                </li>
+            </ul>
+        </div>
+        <div class="navbar-nav ml-auto">
+            <span class="nav-item nav-link" id="cart-icon">Cart (<span id="cart-count">0</span>)</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="jumbotron text-center">
+        <h1 class="display-4" style="color: #ff6f61;">Welcome to Our Shopping Website!</h1>
+        <p class="lead" style="color: #6a5acd;">Find the best dresses, makeup, and slippers right here.</p>
+        <hr class="my-4">
+        <p style="color: #20b2aa;">Explore our latest collections and enjoy shopping!</p>
+        <a class="btn btn-primary btn-lg" href="dresses.html" role="button">Shop Dresses</a>
+        <a class="btn btn-secondary btn-lg" href="makeup.html" role="button">Shop Makeup</a>
+        <a class="btn btn-success btn-lg" href="slippers.html" role="button">Shop Slippers</a>
+    </div>
+
+    <!-- Categories Section -->
+    <div class="container">
+        <h2 class="text-center" style="color: #ff4500;">Our Categories</h2>
+        <div class="row">
+            <!-- Dresses Category -->
+            <div class="col-md-4">
+                <div class="card text-center border border-primary">
+                    <div class="card-body">
+                        <h3 class="card-title" style="color: #1e90ff;">Dresses</h3>
+                        <p class="card-text" style="color: #ff1493;">Discover our wide range of stylish dresses for every occasion.</p>
+                        <a href="dresses.html" class="btn btn-primary">Shop Dresses</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Makeup Category -->
+            <div class="col-md-4">
+                <div class="card text-center border border-primary">
+                    <div class="card-body">
+                        <h3 class="card-title" style="color: #32cd32;">Makeup</h3>
+                        <p class="card-text" style="color: #8a2be2;">Explore our makeup collection to find the perfect products for your look.</p>
+                        <a href="makeup.html" class="btn btn-success">Shop Makeup</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slippers Category -->
+            <div class="col-md-4">
+                <div class="card text-center border border-primary">
+                    <div class="card-body">
+                        <h3 class="card-title" style="color: #ff6347;">Slippers</h3>
+                        <p class="card-text" style="color: #ff8c00;">Comfortable and stylish slippers for your everyday needs.</p>
+                        <a href="slippers.html" class="btn btn-warning">Shop Slippers</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center mt-4" style="color: #696969;">
+        <p>&copy; 2024 Shopping Website. All rights reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
